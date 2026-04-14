@@ -1,0 +1,14 @@
+D:\work_test\epam_cs\project\Program\bin\Debug\net10.0\Program.exe
+D:\work_test\epam_cs\project\Program\bin\Debug\net10.0\Program.deps.json
+D:\work_test\epam_cs\project\Program\bin\Debug\net10.0\Program.runtimeconfig.json
+D:\work_test\epam_cs\project\Program\bin\Debug\net10.0\Program.dll
+D:\work_test\epam_cs\project\Program\bin\Debug\net10.0\Program.pdb
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.GeneratedMSBuildEditorConfig.editorconfig
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.AssemblyInfoInputs.cache
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.AssemblyInfo.cs
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.csproj.CoreCompileInputs.cache
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.dll
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\refint\Program.dll
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.pdb
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\Program.genruntimeconfig.cache
+D:\work_test\epam_cs\project\Program\obj\Debug\net10.0\ref\Program.dll
